@@ -12,7 +12,7 @@ ServerEvents.commandRegistry((event) => {
       .executes((ctx) => {
         announceToPlayer(ctx.source.player);
         return 1;
-      })
+      }),
   );
 });
 
@@ -32,7 +32,7 @@ function announceToPlayer(player) {
   // Repeat the last message title at the end.
   if (lastTitle) {
     player.tell(
-      global.parseTextFormat(`${lastTitle} (open chat and scroll up to read)`)
+      global.parseTextFormat(`${lastTitle} (open chat and scroll up to read)`),
     );
   }
 }
@@ -68,7 +68,7 @@ const MESSAGES = [
     body: `We had eight (8) people enter! Thanks for your submissions, everyone. Judging in progress and results will be returned soon.`,
   },
   {
-    show: true,
+    show: false,
     date: "2026-01-05",
     title: "Contest #1 Results",
     body: `<bold>Theme:</bold> "Welcome to my house !!"
@@ -80,14 +80,28 @@ const MESSAGES = [
 Congrats, and thanks everyone for entering! Prizes and trophies will be delivered today.`,
   },
   {
-    show: true,
+    show: false,
     date: "2026-01-06",
     title: "Contest #2 Begins",
     body: `<bold>Theme:</bold> Year of the Horse
 <bold>Due:</bold> 2026-01-24
 
 <bold><gold>To Enter</gold></bold>
-- Submit one (1) photo <underline>you took</underline> via the hopper at Iris's base (no peeking).
+- Submit one (1) photo <underlined>you took</underlined> via the hopper at Iris's base (no peeking).
+
+<bold><gold>Prizes</gold></bold>
+- All entrants will receive 1 Interplanar Projector, which you can use to import a meme of your choice as a photo. (Or a picture, whatever.)
+- Winner: Gold Trophy + 2 Enchanted Golden Apples
+- Runners-up: Silver Trophy + 1 Enchanted Golden Apple`,
+  },
+  {
+    show: true,
+    date: "2026-02-02",
+    title: "Contest #3: Winter",
+    body: `<bold>Due:</bold> 2026-02-14
+
+<bold><gold>To Enter</gold></bold>
+- Submit one (1) photo <underlined>you took</underlined> via the hopper at Iris's base (no peeking).
 
 <bold><gold>Prizes</gold></bold>
 - All entrants will receive 1 Interplanar Projector, which you can use to import a meme of your choice as a photo. (Or a picture, whatever.)
