@@ -1,13 +1,13 @@
 name = "CreativeCore"
-filename = "CreativeCore_NEOFORGE_v2.13.24_mc1.21.1.jar"
+filename = "CreativeCore_NEOFORGE_v2.13.26_mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/y4IzVJ7J/CreativeCore_NEOFORGE_v2.13.24_mc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/OsZiaDHq/versions/bsTflTIq/CreativeCore_NEOFORGE_v2.13.26_mc1.21.1.jar"
 hash-format = "sha512"
-hash = "a644cee9abf93a5cfcdf27e37124c7283841713a33eeea823abe749d8af2ab2aaff2015aff5d815eddf6723b96e8eebdbec203a2df01513ac794bec696aa62ba"
+hash = "07e7274bd946bab103d98c4430d0e9cd6a9dffb888455f04516ba48ef8a7d5627275b2744f1dd9bcf3ec15225e4a9bb63b376366a716cba8610354d42d0ffb6f"
 
 [update]
 [update.modrinth]
 mod-id = "OsZiaDHq"
-version = "y4IzVJ7J"
+version = "bsTflTIq"

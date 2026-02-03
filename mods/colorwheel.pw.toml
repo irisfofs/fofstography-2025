@@ -1,13 +1,13 @@
 name = "Colorwheel"
-filename = "colorwheel-neoforge-1.1.2+mc1.21.1.jar"
+filename = "colorwheel-neoforge-1.2.1+mc1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/BzHgFoGz/versions/1XO80fz2/colorwheel-neoforge-1.1.2%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/BzHgFoGz/versions/S1XGSWwF/colorwheel-neoforge-1.2.1%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "ad52ab378585a493d816f12cb032ef0a194bfa50790620c0ea80b9836c8507acee67108e9f14dbdcfa79ccde0f4989e247346e406f10716955aab0113c28f267"
+hash = "880158000059cfc686635945c84457807169ba1e25dde0afe8a11e63ee4f1a25a376b53af912efbe8b241e05569ecacc7f0fd5a442f673241f75ad89707499f0"
 
 [update]
 [update.modrinth]
 mod-id = "BzHgFoGz"
-version = "1XO80fz2"
+version = "S1XGSWwF"

@@ -1,13 +1,13 @@
 name = "Vanilla Backport Compat"
-filename = "vb-compat-1.4-1.21.1.jar"
+filename = "vb-compat-1.7-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/jcYHXHwz/versions/3CfBd7Np/vb-compat-1.4-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/jcYHXHwz/versions/Fnr9j5Nt/vb-compat-1.7-1.21.1.jar"
 hash-format = "sha512"
-hash = "8a6632fb139b1cbb1a96e09bdb021d22875d0546ffabbe8bfc9e3a2b3d21e2a3b961899c65ed7553b3ed49fc01e8db84bc1898f6db742f9a1d6a238496bb1c6d"
+hash = "f67ee5f49a80ba78cff392b9c96463f9362065cf5be828992c3fe8806859330a8d9263bd08fb7334f7cd0258c894af15327e4fa790f8c15d5e0889b45747e079"
 
 [update]
 [update.modrinth]
 mod-id = "jcYHXHwz"
-version = "3CfBd7Np"
+version = "Fnr9j5Nt"
