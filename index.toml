@@ -145,13 +145,19 @@ file = "kubejs/README.txt"
 file = "kubejs/assets/emi/index/stacks/dyed_refined_storage_blocks.json"
 
 [[files]]
-file = "kubejs/assets/kubejs/models/block/trophy.json"
+file = "kubejs/assets/kubejs/models/block/gold_trophy.json"
+
+[[files]]
+file = "kubejs/assets/kubejs/models/block/silver_trophy.json"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/block/example_block.png"
 
 [[files]]
-file = "kubejs/assets/kubejs/textures/block/trophy.png"
+file = "kubejs/assets/kubejs/textures/block/gold_trophy.png"
+
+[[files]]
+file = "kubejs/assets/kubejs/textures/block/silver_trophy.png"
 
 [[files]]
 file = "kubejs/assets/kubejs/textures/item/elder_guardian_slab.png"
