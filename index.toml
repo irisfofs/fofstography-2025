@@ -330,6 +330,10 @@ file = "mods/chefs-delight.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/chunksmith.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/clayworks.pw.toml"
 metafile = true
 
@@ -810,6 +814,14 @@ metafile = true
 
 [[files]]
 file = "mods/packwiz-server-updater.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
 metafile = true
 
 [[files]]
