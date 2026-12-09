@@ -88,6 +88,9 @@ file = "config/refinedstorage_quartz_arsenal-common.toml"
 file = "config/tectonic.json"
 
 [[files]]
+file = "config/terralith.json"
+
+[[files]]
 file = "config/toms_storage-common.toml"
 
 [[files]]
@@ -311,6 +314,10 @@ file = "mods/c2me-neoforge.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/c2me-ocl.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/carry-on.pw.toml"
 metafile = true
 
@@ -328,6 +335,10 @@ metafile = true
 
 [[files]]
 file = "mods/clayworks.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
 metafile = true
 
 [[files]]
@@ -523,6 +534,10 @@ file = "mods/entitytexturefeatures.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/envelope.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/euphoria-patches.pw.toml"
 metafile = true
 
@@ -635,6 +650,10 @@ file = "mods/iris.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/irissearch.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/item-highlighter.pw.toml"
 metafile = true
 
@@ -708,6 +727,10 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/living-horizon.pw.toml"
 metafile = true
 
 [[files]]
@@ -870,11 +893,19 @@ file = "mods/scalablelux.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/scholar.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 metafile = true
 
 [[files]]
 file = "mods/showcase-item.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/silken-depths.pw.toml"
 metafile = true
 
 [[files]]
@@ -913,11 +944,11 @@ file = "mods/snow-under-trees.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/sodium-extras.pw.toml"
+file = "mods/sodium-extra.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/sodium-options-api.pw.toml"
+file = "mods/sodium-extras.pw.toml"
 metafile = true
 
 [[files]]
@@ -930,10 +961,6 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/sort-it-out.pw.toml"
 metafile = true
 
 [[files]]
