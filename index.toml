@@ -314,10 +314,6 @@ file = "mods/c2me-neoforge.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/c2me-ocl.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/carry-on.pw.toml"
 metafile = true
 
@@ -941,10 +937,6 @@ metafile = true
 
 [[files]]
 file = "mods/snow-under-trees.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/sodium-extra.pw.toml"
 metafile = true
 
 [[files]]
