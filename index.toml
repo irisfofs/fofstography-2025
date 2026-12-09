@@ -267,10 +267,6 @@ file = "mods/architectury-api.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/backport-copper-age.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/badoptimizations.pw.toml"
 metafile = true
 
@@ -448,6 +444,10 @@ metafile = true
 
 [[files]]
 file = "mods/default-options.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/delight-lib.pw.toml"
 metafile = true
 
 [[files]]
@@ -715,6 +715,10 @@ file = "mods/login-protection.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/mezzconfig.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 metafile = true
 
@@ -827,10 +831,6 @@ metafile = true
 
 [[files]]
 file = "mods/recipe-modification.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/reeses-sodium-options.pw.toml"
 metafile = true
 
 [[files]]
@@ -1037,15 +1037,15 @@ file = "mods/vein-mining.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/vulpine.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
 metafile = true
 
 [[files]]

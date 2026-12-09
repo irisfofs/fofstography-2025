@@ -1,13 +1,13 @@
 name = "Gravestone x Curios API Compat"
-filename = "gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar"
+filename = "gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NaiL8bPN/versions/HwlTVmVu/gravestonecurioscompat-1.21.1-NeoForge-3.0.1.jar"
+url = "https://cdn.modrinth.com/data/NaiL8bPN/versions/Z1PzGMtX/gravestonecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 hash-format = "sha512"
-hash = "61e97e1af9b3439f66c8f79e68f9c8b0feec8ac6bf21f8f2e2d5c888534c4420b96e3067c7937accb42889e3146eadb90ee3a3daae3e89e41441849386805f4c"
+hash = "f28aa5172be644f88c9a2c4ba741a533bced3ca88361c32fc512f4bfea1a545f587e32335f85148b0aa6f064aa830569e36c6cbaacc01a3368a94ba873677ecf"
 
 [update]
 [update.modrinth]
 mod-id = "NaiL8bPN"
-version = "HwlTVmVu"
+version = "Z1PzGMtX"

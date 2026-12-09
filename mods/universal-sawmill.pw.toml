@@ -1,13 +1,13 @@
 name = "Sawmill"
-filename = "sawmill-1.21-1.7.2-neoforge.jar"
+filename = "sawmill-1.21-1.9.3-neoforge.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/WRaRZdTd/versions/J9bHjnTh/sawmill-1.21-1.7.2-neoforge.jar"
+url = "https://cdn.modrinth.com/data/WRaRZdTd/versions/XctMT753/sawmill-1.21-1.9.3-neoforge.jar"
 hash-format = "sha512"
-hash = "e3ebcf386ebdcec7c08e3aaf8d68e8b7f395681bb39f1fb9ce7224188e33f3c1116bb96f6f480035ad04d45d51cc85f2f4c729ef8e6b1b783a90c706792f845e"
+hash = "efb42e0328b891b03b0d87cf9e25df2c3342f0ebb6b3b5256bb7a1a9188141f69b0dbe934c3f24b3f241a4129e2794d3ce1c719b14fb656260dcb8c2e3e9e604"
 
 [update]
 [update.modrinth]
 mod-id = "WRaRZdTd"
-version = "J9bHjnTh"
+version = "XctMT753"

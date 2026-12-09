@@ -1,13 +1,13 @@
 name = "Easel Does It!"
-filename = "easel_does_it-1.21.1-2.0.2.jar"
+filename = "easel_does_it-1.21.1-2.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/SaKy2xRK/versions/lQQDi5XG/easel_does_it-1.21.1-2.0.2.jar"
+url = "https://cdn.modrinth.com/data/SaKy2xRK/versions/zZeTmYnM/easel_does_it-1.21.1-2.0.3.jar"
 hash-format = "sha512"
-hash = "c4bd27c7cd229a274ae4472ec03441d7ab3a87fff7f4855f54e5966ebce3bdac663fe53700c9ea5dab23e4108fa6ba48a8273001f13d5febe5284d551e5f68b8"
+hash = "58daf17cc435e6b9384e3bd9f7562beb6b9fcbf3a6b5e7150bb679fd4ad26ed7569752f6094792dd117e1a88d62770932b5a957b783522fd18a7966aa992b409"
 
 [update]
 [update.modrinth]
 mod-id = "SaKy2xRK"
-version = "lQQDi5XG"
+version = "zZeTmYnM"
