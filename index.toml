@@ -37,6 +37,9 @@ file = "config/defaultoptions/servers.dat"
 file = "config/easyanvils-server.toml"
 
 [[files]]
+file = "config/freecam.json5"
+
+[[files]]
 file = "config/functionalstorage/functionalstorage-common.toml"
 
 [[files]]
