@@ -549,10 +549,6 @@ file = "mods/enchantment-descriptions.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/enderpearl-backport.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/enhanced-groups.pw.toml"
 metafile = true
 
