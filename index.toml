@@ -250,6 +250,12 @@ file = "kubejs/startup_scripts/src/hauser.js"
 file = "kubejs/startup_scripts/src/parseTextFormat.js"
 
 [[files]]
+file = "mods/Platform-neoforge-1.21.1-1.4.3.0.2647.3.jar"
+
+[[files]]
+file = "mods/VanillaBackport-neoforge-1.21.1-1.3.0.2647.1 (1).jar"
+
+[[files]]
 file = "mods/abnormals-delight.pw.toml"
 metafile = true
 
@@ -989,10 +995,6 @@ metafile = true
 
 [[files]]
 file = "mods/tectonic.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/terrablender.pw.toml"
 metafile = true
 
 [[files]]
