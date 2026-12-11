@@ -10,34 +10,35 @@ ServerEvents.recipes((event) => {
   event.replaceInput(
     { output: "farmersdelight:fried_egg" },
     "minecraft:egg",
-    "#c:eggs/bird"
+    "#c:eggs/bird",
   );
 
   // Allow using all eggs and egg substitutes.
   event.replaceInput(
     { output: "neapolitan:vanilla_pudding" },
     "minecraft:egg",
-    "#c:eggs"
+    "#c:eggs",
   );
   event.replaceInput(
     { output: "createfood:raw_ube_cake_base" },
     "minecraft:egg",
-    "#c:eggs"
+    "#c:eggs",
   );
 
   // Manually recreate Create and Farmer's Delight cooking recipes, since
   // replaceInput doesn't work on them.
-  event.remove({
-    id: "createfood:create/mixing/boiled_egg_from_mixing_heated_water",
-  });
-  event.recipes.create
-    .mixing("createfood:boiled_egg", [
-      Ingredient.of("#c:eggs/bird"),
-      Fluid.sizedIngredientOf("minecraft:water", 125),
-      Ingredient.of("#c:salt"),
-    ])
-    .heated()
-    .id("fofs:createfood/create/mixing/boiled_egg_from_mixing_heated_water");
+  // This one doesn't work the first time and it's very annoying.
+  // event.remove({
+  //   id: "createfood:create/mixing/boiled_egg_from_mixing_heated_water",
+  // });
+  // event.recipes.create
+  //   .mixing("createfood:boiled_egg", [
+  //     Ingredient.of("#c:eggs/bird"),
+  //     Fluid.sizedIngredientOf("minecraft:water", 125),
+  //     Ingredient.of("#c:salt"),
+  //   ])
+  //   .heated()
+  //   .id("fofs:createfood/create/mixing/boiled_egg_from_mixing_heated_water");
 
   event.remove({
     id: "createfood:farmersdelight/cooking/boiled_egg_from_cooking",
