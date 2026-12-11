@@ -133,6 +133,9 @@ file = "config/veinmining-server.toml"
 file = "config/voicechat/voicechat-server.properties"
 
 [[files]]
+file = "config/xaero/lib/common.cfg"
+
+[[files]]
 file = "config/xaero/minimap/server_profiles/default.cfg"
 
 [[files]]
@@ -170,6 +173,12 @@ file = "configureddefaults/config/veinmining-client.toml"
 
 [[files]]
 file = "configureddefaults/config/voicechat/voicechat-client.properties"
+
+[[files]]
+file = "configureddefaults/config/xaero/minimap/profiles/default.cfg"
+
+[[files]]
+file = "configureddefaults/config/xaerohud.txt"
 
 [[files]]
 file = "kubejs/README.txt"
