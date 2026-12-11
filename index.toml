@@ -163,9 +163,6 @@ file = "configureddefaults/config/particle_core_config.toml"
 file = "configureddefaults/config/pingwheel.json"
 
 [[files]]
-file = "configureddefaults/config/sodiumextras-client.toml"
-
-[[files]]
 file = "configureddefaults/config/sound_physics_remastered/soundphysics.properties"
 
 [[files]]
