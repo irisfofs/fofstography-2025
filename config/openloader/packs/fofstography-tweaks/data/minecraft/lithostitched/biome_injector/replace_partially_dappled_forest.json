@@ -1,0 +1,25 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:plains",
+    "minecraft:forest",
+    "minecraft:birch_forest",
+    "minecraft:dark_forest",
+    "minecraft:flower_forest",
+    "minecraft:grove",
+    "minecraft:old_growth_birch_forest",
+    "minecraft:old_growth_pine_taiga",
+    "minecraft:old_growth_spruce_taiga",
+    "minecraft:snowy_taiga",
+    "minecraft:taiga"
+  ],
+  "replacement": "minecraft:dappled_forest",
+  "parameters": {
+    "weirdness": { "min_inclusive": 0.05, "max_inclusive": 1 },
+    "continentalness": { "min_inclusive": -0.2, "max_inclusive": 0.03 },
+    "erosion": { "min_inclusive": 0.05, "max_inclusive": 0.4 },
+    "temperature": { "min_inclusive": -0.45, "max_inclusive": -0.155 },
+    "humidity": { "min_inclusive": -0.1, "max_inclusive": 0.1 }
+  }
+}

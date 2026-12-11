@@ -46,6 +46,33 @@ file = "config/jade/jade.json"
 file = "config/jei-server.toml"
 
 [[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/add_points_dappled_forest.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/force_placement_dappled_forest_1.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/force_placement_dappled_forest_2.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/force_placement_dappled_forest_3.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/force_placement_dappled_forest_4.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/force_placement_dappled_forest_aggressive_test.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/replace_partially_dappled_forest_3.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/lithostitched/biome_injector/replace_partially_dappled_forest.json"
+
+[[files]]
+file = "config/openloader/packs/fofstography-tweaks/data/minecraft/lithostitched/biome_injector/replace_partially_dappled_forest_2.json"
+
+[[files]]
 file = "config/openloader/packs/fofstography-tweaks/data/minecraft/tags/block/enderman_holdable.json"
 
 [[files]]

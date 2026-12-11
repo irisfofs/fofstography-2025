@@ -1,0 +1,16 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": ["minecraft:forest", "minecraft:birch_forest"],
+  "replacement": "minecraft:dappled_forest",
+  "parameters": {
+    "temperature": {
+      "min_inclusive": -0.45,
+      "max_inclusive": -0.155
+    },
+    "humidity": {
+      "mix_inclusive": -0.2,
+      "max_inclusive": 0.1
+    }
+  }
+}
