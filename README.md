@@ -6,19 +6,20 @@ It has Create, but there's minimal progression beyond vanilla, and (almost) no s
 
 0. Already know me (Iris).
 1. Message me (still Iris) your Minecraft account name to allowlist you.
-2. Download the modpack from https://ink.horse/minecraft/Fofstography%202025.zip. Import it into [Prism Launcher](https://prismlauncher.org/). packwiz will do the rest when you launch it.
+2. Download the modpack from https://s.ink.horse/minecraft/Fofstography%202026.zip. Import it into [Prism Launcher](https://prismlauncher.org/). packwiz will do the rest when you launch it.
 
 ### Specific tweaks
 
 - [Jade](https://modrinth.com/mod/jade) (WAILA) is installed, you just have to hold <kbd>Left Alt</kbd> to show it. (You can change this in the config if you want but I thought it'd be a fun default.)
-- [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) is on <kbd>.</kbd>, but cave mode and entity radar are disabled.
+- [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) is on <kbd>m</kbd>, but cave mode and entity radar are disabled.
 - [Freecam](https://modrinth.com/mod/freecam) is on <kbd>F4</kbd>. Use responsibly; `doom_2016_you_control_the_buttons_you_press.jpg`, etc.
-- [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) is included; press <kbd>V</kbd> after joining if it doesn't prompt you to set it up.
+- [Simple Voice Chat](https://modrinth.com/plugin/simple-voice-chat) is included; press <kbd>V</kbd> after joining to set it up. (Mute is <kbd>.</kbd>)
 
 ### Notable mods
+
 - Exposure
 - Create
-- Functional Storage
+- Functional Storage (drawers)
 - Tom's Simple Storage Mod
 - Refined Storage
 
