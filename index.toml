@@ -115,6 +115,9 @@ file = "config/pickupnotifier/pickupnotifier-client.toml"
 file = "config/refinedstorage_quartz_arsenal-common.toml"
 
 [[files]]
+file = "config/snowrealmagic-common.yaml"
+
+[[files]]
 file = "config/tectonic.fofs2025.json"
 
 [[files]]
@@ -146,6 +149,9 @@ file = "configureddefaults/config/iris.properties"
 
 [[files]]
 file = "configureddefaults/config/moreculling.toml"
+
+[[files]]
+file = "configureddefaults/config/particle_core_config.toml"
 
 [[files]]
 file = "configureddefaults/config/pingwheel.json"
@@ -1116,10 +1122,6 @@ metafile = true
 
 [[files]]
 file = "resourcepacks/mt-ct-d.pw.toml"
-metafile = true
-
-[[files]]
-file = "resourcepacks/no-potion-particles.pw.toml"
 metafile = true
 
 [[files]]
