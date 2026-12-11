@@ -578,10 +578,6 @@ file = "mods/exposure-expanded.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/exposure-knowlogy.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/exposure-polaroid.pw.toml"
 metafile = true
 
@@ -718,10 +714,6 @@ file = "mods/kiwi.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/knowlogy.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/kobolds.pw.toml"
 metafile = true
 
@@ -739,10 +731,6 @@ metafile = true
 
 [[files]]
 file = "mods/kubejs.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/lavender.pw.toml"
 metafile = true
 
 [[files]]
@@ -1041,10 +1029,6 @@ metafile = true
 
 [[files]]
 file = "mods/toastbegone.pw.toml"
-metafile = true
-
-[[files]]
-file = "mods/toms-storage-knowlogy.pw.toml"
 metafile = true
 
 [[files]]
