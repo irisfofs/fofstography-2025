@@ -112,7 +112,7 @@ file = "config/pickupnotifier/pickupnotifier-client.toml"
 file = "config/refinedstorage_quartz_arsenal-common.toml"
 
 [[files]]
-file = "config/tectonic.json"
+file = "config/tectonic.fofs2025.json"
 
 [[files]]
 file = "config/terralith.json"
