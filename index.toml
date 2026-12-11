@@ -49,6 +49,9 @@ file = "config/jade/jade.json"
 file = "config/jei-server.toml"
 
 [[files]]
+file = "config/livinghorizon-server.json"
+
+[[files]]
 file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/add_points_dappled_forest.json"
 
 [[files]]
@@ -146,6 +149,9 @@ file = "configureddefaults/config/DistantHorizons.toml"
 
 [[files]]
 file = "configureddefaults/config/iris.properties"
+
+[[files]]
+file = "configureddefaults/config/livinghorizon.json"
 
 [[files]]
 file = "configureddefaults/config/moreculling.toml"
@@ -747,6 +753,10 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/living-horizon.pw.toml"
 metafile = true
 
 [[files]]
