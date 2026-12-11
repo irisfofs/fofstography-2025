@@ -334,10 +334,6 @@ file = "mods/chunksmith.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/clayworks.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/clientsort.pw.toml"
 metafile = true
 
