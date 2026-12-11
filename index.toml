@@ -16,9 +16,6 @@ file = "config/almostunified/unification/materials.json"
 file = "config/carryon-common.toml"
 
 [[files]]
-file = "config/clayworks-common.toml"
-
-[[files]]
 file = "config/create-common.toml"
 
 [[files]]
