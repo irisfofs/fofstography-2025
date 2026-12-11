@@ -1019,6 +1019,10 @@ file = "mods/supplementaries.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/tameable-foxes.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/tectonic.pw.toml"
 metafile = true
 
