@@ -95,7 +95,7 @@ Congrats, and thanks everyone for entering! Prizes and trophies will be delivere
 - Runners-up: Silver Trophy + 1 Enchanted Golden Apple`,
   },
   {
-    show: true,
+    show: false,
     date: "2026-02-02",
     title: "Contest #3: Winter",
     body: `<bold>Due:</bold> 2026-02-14
@@ -105,6 +105,28 @@ Congrats, and thanks everyone for entering! Prizes and trophies will be delivere
 
 <bold><gold>Prizes</gold></bold>
 - All entrants will receive 1 Interplanar Projector, which you can use to import a meme of your choice as a photo. (Or a picture, whatever.)
+- Winner: Gold Trophy + 2 Enchanted Golden Apples
+- Runners-up: Silver Trophy + 1 Enchanted Golden Apple`,
+  },
+  {
+    show: true,
+    date: "2026-12-11",
+    title: "Hewwo Everypony!!",
+    body: `<bold>Welcome to my minecraft server!!</bold>
+Let's try to stay a lot closer together this time! For the first week or two, let's stay in this mountain valley. I have not added a world border, but I can.
+
+pls no speedrun <3 you control the buttons you press`
+  },
+  {
+    show: false,
+    date: "2026-12-11",
+    title: "Contest #1: Essential",
+    body: `<bold>Due:</bold> 2026-12-20
+
+<bold><gold>To Enter</gold></bold>
+- Submit one (1) photo <underlined>you took</underlined> via the hopper at Iris's base (no peeking). Unless Iris doesn't have a base. We'll play it by ear.
+
+<bold><gold>Prizes</gold></bold>
 - Winner: Gold Trophy + 2 Enchanted Golden Apples
 - Runners-up: Silver Trophy + 1 Enchanted Golden Apple`,
   },
