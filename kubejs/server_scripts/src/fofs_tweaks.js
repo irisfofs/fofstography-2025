@@ -7,12 +7,7 @@ ServerEvents.recipes((event) => {
     .id("fofs:unspicy_magma_cream");
 
   // Remove recipe for Interplanar Projector.
-  event.remove({ id: "exposure:interplanar_projector" });
-
-  // Manually add Vanilla Backport and Copper Age Backport compat.
-  event.shaped(Item.of("minecraft:pale_oak_shelf", 6), ["AAA", "   ", "AAA"], {
-    A: "minecraft:stripped_pale_oak_log",
-  });
+  // event.remove({ id: "exposure:interplanar_projector" });
 });
 
 // Custom tag for Jade equipment requirement.
