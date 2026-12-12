@@ -49,6 +49,9 @@ file = "config/jei-server.toml"
 file = "config/livinghorizon-server.json"
 
 [[files]]
+file = "config/logbegone.json"
+
+[[files]]
 file = "config/openloader/packs/fofstography-tweaks/data/minecraft/ignore/add_points_dappled_forest.json"
 
 [[files]]
@@ -756,6 +759,10 @@ metafile = true
 
 [[files]]
 file = "mods/living-horizon.pw.toml"
+metafile = true
+
+[[files]]
+file = "mods/log-begone.pw.toml"
 metafile = true
 
 [[files]]
