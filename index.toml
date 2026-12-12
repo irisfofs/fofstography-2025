@@ -378,10 +378,6 @@ file = "mods/chefs-delight.pw.toml"
 metafile = true
 
 [[files]]
-file = "mods/chunksmith.pw.toml"
-metafile = true
-
-[[files]]
 file = "mods/clientsort.pw.toml"
 metafile = true
 
