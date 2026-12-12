@@ -16,6 +16,9 @@ file = "config/almostunified/unification/materials.json"
 file = "config/carryon-common.toml"
 
 [[files]]
+file = "config/config.json5"
+
+[[files]]
 file = "config/create-common.toml"
 
 [[files]]
@@ -152,6 +155,9 @@ file = "configureddefaults/README.md"
 
 [[files]]
 file = "configureddefaults/config/DistantHorizons.toml"
+
+[[files]]
+file = "configureddefaults/config/config.json5"
 
 [[files]]
 file = "configureddefaults/config/iris.properties"
