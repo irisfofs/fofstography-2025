@@ -3,7 +3,9 @@
     "phrases": [
       "Disconnecting VANILLA connection attempt",
       "Channels ",
-      "Null biome string deserialized"
+      "Null biome string deserialized",
+      "Refreshing OpenPaC BlueMap markers",
+      "Refreshed OpenPaC BlueMap markers"
     ],
     "regex": ["Disconnecting VANILLA connection attempt", "Channels "]
   }
