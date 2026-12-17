@@ -1,13 +1,13 @@
 name = "Collective"
-filename = "collective-1.21.1-8.94.jar"
+filename = "collective-1.21.1-9.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/7oEEUI6d/collective-1.21.1-8.94.jar"
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/hfalPvOI/collective-1.21.1-9.2.jar"
 hash-format = "sha512"
-hash = "46190196a1839ad8a030cc0bc920279e3d29a06d2b989f0b182e9c176e535c7c1e8a9418a90fe8ef37ddecb97a678c70d8ad1316586f0f211d1ff8b6d323a300"
+hash = "45455cafb2be775d6e44dc79ad3dda6b30947754d8b73dae69338ec79361f38cc3095a64bbc2e0d61b4b6e05fa77b1c9705bd8562789bd3a5e751b6097892170"
 
 [update]
 [update.modrinth]
 mod-id = "e0M1UDsY"
-version = "7oEEUI6d"
+version = "hfalPvOI"

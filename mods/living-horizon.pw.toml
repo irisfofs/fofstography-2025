@@ -1,18 +1,17 @@
 name = "Living Horizon"
-filename = "livinghorizon-0.20.0-mc1.21.1-neoforge.jar"
+filename = "livinghorizon-0.21.0-mc1.21.1-neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "38a586d9cb5e74da5b84eab62c44c25dabff0b2f"
+hash = "6191ac72b8193798bf2de4b6853d807a76bcc486"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10081381
+file-id = 10350580
 project-id = 1730768
 
 [option]
 optional = true
-default = false
 description = "Renders players and mobs outside render distance as low-res sprites. Unfortunately it makes these sprites on the main thread (as of 2026-12-17), causing regular clientside lag spikes."
