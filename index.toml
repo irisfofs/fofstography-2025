@@ -847,6 +847,10 @@ file = "mods/owo-lib.pw.toml"
 metafile = true
 
 [[files]]
+file = "mods/packwiz-modpack-loader.pw.toml"
+metafile = true
+
+[[files]]
 file = "mods/packwiz-server-updater.pw.toml"
 metafile = true
 
