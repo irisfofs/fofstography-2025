@@ -4,7 +4,7 @@
   "minApparentPixels": 0.0,
   "extendFarPlane": true,
   "depthOcclusion": true,
-  "offlinePlayers": true,
+  "offlinePlayers": false,
   "maxOfflinePlayers": 256,
   "offlineLife": false,
   "offlineRoam": 0,

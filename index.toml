@@ -52,9 +52,6 @@ file = "config/jei-server.toml"
 file = "config/livinghorizon-server.json"
 
 [[files]]
-file = "config/livinghorizon.json"
-
-[[files]]
 file = "config/logbegone.json"
 
 [[files]]

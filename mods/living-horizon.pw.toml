@@ -11,3 +11,8 @@ mode = "metadata:curseforge"
 [update.curseforge]
 file-id = 10081381
 project-id = 1730768
+
+[option]
+optional = true
+default = false
+description = "Renders players and mobs outside render distance as low-res sprites. Unfortunately it makes these sprites on the main thread (as of 2026-12-17), causing regular clientside lag spikes."
