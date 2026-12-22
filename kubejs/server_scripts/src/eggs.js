@@ -26,10 +26,20 @@ ServerEvents.recipes((event) => {
   );
 
   event.replaceInput(
-    { id: "createfood:create/mixing/egg_fluid_from_mixing" },
+    { output: Fluid.of("createfood:egg", 250) },
     "minecraft:egg",
     "#c:eggs/bird",
-  )
+  );
+
+  // Create out own recipes if the replacing doesn't work.
+  event.recipes.create.emptying(
+    [Fluid.of("createfood:egg", 250), "createfood:eggshell"],
+    Ingredient.of("#c:eggs/bird"),
+  );
+  event.recipes.create.mixing(
+    [Fluid.of("createfood:egg", 250), "createfood:eggshell"],
+    Ingredient.of("#c:eggs/bird"),
+  );
 
   // Manually recreate Create and Farmer's Delight cooking recipes, since
   // replaceInput doesn't work on them.
